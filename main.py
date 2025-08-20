@@ -1,9 +1,7 @@
-#  class and Opject 
+# Inheritance
+from samsung import Samsung
+from Iphone import Iphone
 
-from studentFile import Student
 
-student1 = Student("Mohamed", 21, "A", "Egepot") 
-student2 = Student("Ahemd", 22, "B", "Qater")
-
-print(student1.name)
-print(student2.country)
+print(Samsung.Company())
+print(Iphone.Company() )
